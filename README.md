@@ -123,7 +123,7 @@ Credit_Card_Fraud_Detection/
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Credit_Card_Fraud_Detection.git
+git clone https://github.com/praveenyampalla95/Credit_Card_Fraud_Detection.git
 ```
 
 Install dependencies
